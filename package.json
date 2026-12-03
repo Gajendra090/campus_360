@@ -1,0 +1,23 @@
+{
+  "name": "campus360",
+  "version": "1.0.0",
+  "description": "Campus360 - College Management Platform for Shree Devi Institute of Technology, Mangalore",
+  "scripts": {
+    "start": "node server/server.js",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "build:client": "npm run build --prefix client",
+    "test:hardening": "node server/test_step10_1_hardening.js",
+    "pm2:start": "pm2 start ecosystem.config.js --env production",
+    "pm2:reload": "pm2 reload ecosystem.config.js --env production",
+    "pm2:stop": "pm2 stop ecosystem.config.js"
+  },
+  "keywords": [
+    "campus360",
+    "sdit",
+    "mern"
+  ],
+  "author": "SDIT Mangalore",
+  "license": "ISC"
+}

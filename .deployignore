@@ -1,0 +1,39 @@
+# =================================================================
+# Campus360 Production / Staging Release Exclusion List
+# Excludes development-only demo tooling, legacy seeders, tests,
+# scratch scripts, local backups, and environment secret files.
+# =================================================================
+
+.git/
+.github/
+.vscode/
+.idea/
+
+# Development-only demo scripts & demo DB tooling (never deploy)
+tools/
+server/scripts/
+server/utils/seed*.js
+
+# Automated & manual test suites
+server/tests/
+server/test_*.js
+
+# Local development environment secrets & local storage
+.env
+.env.*
+server/.env*
+client/.env*
+!*.env.example
+!server/.env.example
+!client/.env.example
+server/uploads/
+server/uploads_demo/
+server/backups/
+server/scratch/
+
+# Dependencies & logs (reinstall cleanly on target host)
+node_modules/
+client/node_modules/
+server/node_modules/
+logs/
+*.log
